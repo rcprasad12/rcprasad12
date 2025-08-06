@@ -1,4 +1,4 @@
-# Hi there, I'm rcprasad12 👋
+# Hi there, I'm Ramesh Chandra Prasad👋
 
 Welcome to my GitHub profile!  
 I'm passionate about coding, learning new technologies, and building awesome projects.
